@@ -3,9 +3,16 @@
 *.pth
 *.whl
 *.swp
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.tgz
 
 data/
 ckpt/
+logs/
+download/
 work_dirs*/
 dist_test/
 vis/
@@ -19,3 +26,18 @@ __pycache__/
 
 job_scripts/
 temp_ops/
+
+# conda / pip caches & local envs
+.conda/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# editor/OS
+.DS_Store
+.idea/
+.vscode/

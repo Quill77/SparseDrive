@@ -13,4 +13,3 @@ python tools/data_converter/nuscenes_converter.py nuscenes \
     --out-dir ./data/infos/ \
     --extra-tag nuscenes \
     --version v1.0
-
